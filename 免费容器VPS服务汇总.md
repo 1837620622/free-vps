@@ -436,9 +436,8 @@ ssh user@100.x.x.x
 
 ### 📬 联系方式
 
-**WeChat**: 1837620622  
 **Author**: 传康kk  
-**Email**: 2040168455@qq.com
+**Email**: chuankangkk1@gmail.com
 
 ---
 

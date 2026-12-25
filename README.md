@@ -143,8 +143,7 @@ railway up
 
 | 平台 | 联系 |
 |------|------|
-| 💬 WeChat | 1837620622 |
-| 📧 Email | 2040168455@qq.com |
+| 📧 Email | chuankangkk1@gmail.com |
 | 👤 Author | 传康kk |
 | 📺 Bilibili | 万能程序员 |
 
